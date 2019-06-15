@@ -1,4 +1,4 @@
-[Selectors](https://github.com/Mpstark/AIToolkit/wiki/AIOverrideDef-Selectors) for both `Unit/TeamAIOverrideDef`s
+[Selectors](https://github.com/Mpstark/AIToolkit/wiki/Selectors) for both `Unit/TeamAIOverrideDef`s
 
 **[UnitAIOverrideDef](https://github.com/Mpstark/AIToolkit/wiki/Resource:-UnitAIOverrideDef)**: Used to change unit's behavior by affecting its behavior tree, behavior variables, influence map factors, etc.
 * [Behavior Trees](https://github.com/Mpstark/AIToolkit/wiki/Unit:-Behavior-Trees): Calculates the moves that the AI takes, think of it like the "brain" of the unit AI
