@@ -1,3 +1,5 @@
+[How selectors work](https://github.com/Mpstark/AIToolkit/wiki/AIOverrideDef-Selectors) for `Unit/TeamAIOverrideDef`s
+
 **[UnitAIOverrideDef](https://github.com/Mpstark/AIToolkit/wiki/UnitAIOverrideDef)**: Used to change unit's behavior by affecting its behavior tree, behavior variables, influence map factors
 * [Changing behavior tree]()
 
