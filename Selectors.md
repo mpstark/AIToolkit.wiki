@@ -6,14 +6,27 @@ Each `Selector` has a `TypeName`, from a list of provided `Selector` types and a
 
 ### Unit Selectors (Only Unit)
 
-* Role *(i.e. Brawler)*
-* Tree *(i.e. CoreAITree)*
+|TypeName|Note|Example SelectString|
+|--------|----|--------------------|
+|Role|Must be in `UnitRole` enum|"Brawler"|
+|Tag||"unit_jumpOK"|
+|Tree|Must be in `BehaviorTreeIDEnum`|"CoreAITree"|
+|VariantName|Can use multiple separated by a space|"AS7-D AS7-D-HT"|
 
 ### Team Selectors (Both Unit/Team)
 
-* TeamName *(i.e. Player 1)*
+|TypeName|Note|Example SelectString|
+|--------|----|--------------------|
+|TeamName||"Player 1"
+|Faction|Must be in `Faction` enum|"AuriganRestoration"|
+|IsPlayerEnemy|true/false|"true"|
 
 ### Combat Selectors (Both Unit/Team)
 
-* IsInterleaved *(true/false)*
-
+|TypeName|Note|Example SelectString|
+|--------|----|--------------------|
+|ContractType|Must be in `ContractType` enum|"SimpleBattle"|
+|PlanetBiome|Must be in `Biome.BIOMESKIN` enum|"urbanHighTech"|
+|IsInterleaved|true/false|"true"|
+|IsSkirmish|true/false|"true"|
+|IsStoryContract|true/false|"true"|
